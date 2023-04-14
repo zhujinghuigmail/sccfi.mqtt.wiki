@@ -4,7 +4,7 @@ sudo su    提升权限
 apt-get update  升级
 
 
-curl -ssl https://get.docker.com | sh   安装库
+curl -sSL http://get.docker.com | sh   安装库
 
 
 dock pull emqx/emqx   mqtt开源库
