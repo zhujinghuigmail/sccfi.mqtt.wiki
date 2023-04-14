@@ -1,5 +1,13 @@
-sudo su
-apt-get update
-curl -ssl https://get.docker.com | sh
-dock pull emqx/emqx
-dock run -d --name emqx -p 18083:18083 -p 1883:1883 emqx/emqx:latest
+sudo su    提升权限
+
+
+apt-get update  升级
+
+
+curl -ssl https://get.docker.com | sh   安装库
+
+
+dock pull emqx/emqx   mqtt开源库
+
+
+dock run -d --name emqx -p 18083:18083 -p 1883:1883 emqx/emqx:latest   启动mqtt
