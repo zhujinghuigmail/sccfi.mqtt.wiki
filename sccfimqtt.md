@@ -1,3 +1,6 @@
+系统版本：Linux Ubuntu 20.04 X86 64 Minimal Latest V2
+
+
 sudo su    提升权限
 
 
